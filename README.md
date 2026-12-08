@@ -5,9 +5,9 @@
 
 AI engineer, with a formation in signal processing, particularly computer vision and machine learning / deep learning. 
 
-## 🔬 Current Focus
+## 🔬 Last project
 
-I'm currently exploring the subject of uncertainty quantification in multi-tasks deep learning models. 
+Uncertainty quantification in multi-tasks deep learning models. 
 
 ## 💻 Technical Skills
 
